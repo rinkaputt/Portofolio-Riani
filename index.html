@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <title>Portofolio Riani Eka Putri</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+    <header>
+    <img src="foto diri.png" alt="Foto Profil" class="profile-img">
+
+    <div class="header-text">
+        <h1>Riani Eka Putri</h1>
+        <p>Software Engineering Student | UI/UX Design | Freelancer</p>
+    </div>
+</header>
+    
+    <nav>
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Project</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+    
+    <section id="about">
+        <h2>About Me</h2>
+        <p>I am a Software Engineering student at Universitas Insan Pembangunan Indonesia with a strong interest in web development and UI/UX design. I enjoy learning new technologies, solving problems creatively, and working both independently and in teams.
+
+I have experience in frontend development using HTML, CSS, and JavaScript, as well as UI/UX design using Axure RP9 and Figma. I am also active as a freelancer in affiliate marketing. Through my role as a secretary in the Software Engineering Student Association (HMSE), I developed strong communication, documentation, and organizational skills.
+
+I am passionate about continuous learning and aim to grow into a professional software engineer who can contribute to meaningful and impactful projects.</p>
+    </section>
+    
+    <section id="projects">
+        <h2>Project</h2>
+        <div class="project">
+            <h3>Website Cafe</h3>
+            <p>Project Web sederhana menggunakan Html, Css, Dan JavaScript</p>
+            <a href="https://rinkaputt.github.io/Website-Cafe/" target="_blank">Lihat Project</a>
+        </div>
+    </section>
+    
+    <section id="contact">
+        <h2>Contact</h2>
+        <div class="social-icons">
+            <a href="Email: rianiputri381@gmail.com" target="_blank"><img src="black-email-icon-png-6.png" alt="Email"></a>
+            <a href="https://instagram.com/rkaputt" target="_blank"><img src="1516920567instagram-png-logo-transparent.png" alt="Instagram"></a>
+            <a href="https://wa.me/081221924672" target="_blank"><img src="whatsapp-icon-free-png.webp" alt="WhatsApp"></a>
+            <a href="https://linkedin.com/in/username" target="_blank"><img src="linkedin-icon-2048x2048-ya5g47j2.png" alt="LinkedIn"></a>
+        </div>
+    </section>
+    
+    <footer>
+        <p>&copy; Riani Eka Putri</p>
+    </footer>
+    
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            const links = document.querySelectorAll("nav ul li a");
+            links.forEach(link => {
+                link.addEventListener("click", function(event) {
+                    event.preventDefault();
+                    const targetId = this.getAttribute("href").substring(1);
+                    const targetSection = document.getElementById(targetId);
+                    targetSection.scrollIntoView({ behavior: "smooth" });
+                });
+            });
+        });
+    </script>
+</body>
+</html>
